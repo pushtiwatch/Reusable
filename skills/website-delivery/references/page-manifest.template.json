@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "sourceRevision": "replace-with-source-commit",
+  "locales": [
+    "en",
+    "hi",
+    "te"
+  ],
+  "tokenSources": [
+    "design-system/tokens/semantic.json"
+  ],
+  "sharedContent": {
+    "en": "content/common/en.json",
+    "hi": "content/common/hi.json",
+    "te": "content/common/te.json"
+  },
+  "components": {
+    "language-selector": {
+      "decision": "reuse",
+      "source": "components/language-selector.html",
+      "story": "storybook/language-selector.stories.js"
+    }
+  },
+  "pages": [
+    {
+      "id": "help",
+      "route": "/help",
+      "components": [
+        "language-selector"
+      ],
+      "content": {
+        "en": "content/help/en.md",
+        "hi": "content/help/hi.md",
+        "te": "content/help/te.md"
+      },
+      "review": {
+        "en": "source",
+        "hi": "pending",
+        "te": "pending"
+      },
+      "evidence": "",
+      "localeRoutes": {
+        "en": "/help",
+        "hi": "/hi/help",
+        "te": "/te/help"
+      },
+      "references": []
+    }
+  ],
+  "excluded": []
+}
